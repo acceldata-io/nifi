@@ -160,7 +160,7 @@
         <grpc.version>1.75.0</grpc.version>
         <protobuf.version>3.25.5</protobuf.version>
         <com.mchange.c3p0.version>0.12.0</com.mchange.c3p0.version>
-        <com.mchange.mchange-commons-java.version>0.4.0</com.mchange.mchange-commons-java.version>
+        <com.mchange.mchange-commons-java.version>0.6.0</com.mchange.mchange-commons-java.version>
     </properties>
     <dependencyManagement>
         <dependencies>
@@ -1202,7 +1202,7 @@
                                         <!-- Exclude SSHD 2.9.1 and earlier due to CVE-2022-45047 -->
                                         <exclude>org.apache.sshd:*:[,2.9.1]</exclude>
                                         <exclude>com.mchange:c3p0:[,0.12.0)</exclude>
-                                        <exclude>com.mchange:mchange-commons-java:[,0.4.0)</exclude>
+                                        <exclude>com.mchange:mchange-commons-java:[,0.6.0)</exclude>
                                         <!-- The Spock Framework should not be used for testing -->
                                         <exclude>org.spockframework:*</exclude>
                                     </excludes>
