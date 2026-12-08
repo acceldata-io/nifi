@@ -22,7 +22,7 @@
 
     <properties>
         <parquet.version>1.16.0</parquet.version>
-        <guava.version>33.5.0-jre</guava.version>
+        <guava.version>33.7.2-jre</guava.version>
         <protobuf.version>4.33.2</protobuf.version>
         <grpc.version>1.77.0</grpc.version>
         <!-- Check Ingest SDK and JDBC compatibility when upgrading -->
