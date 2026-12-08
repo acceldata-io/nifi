@@ -26,7 +26,7 @@
     <properties>
         <odp.release.version>3.3.6.7-SNAPSHOT</odp.release.version>
         <guava.version>33.7.2-jre</guava.version>
-        <jline.version>3.30.14</jline.version>
+        <jline.version>3.30.15</jline.version>
     </properties>
 
     <build>
