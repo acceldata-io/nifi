@@ -95,6 +95,12 @@
                 </exclusion>
             </exclusions>
         </dependency>
+        <!-- Guava 33.7.2-jre dropped jsr305, and cloud-core excludes it. Pub/Sub uses Nullable. -->
+        <dependency>
+            <groupId>com.google.code.findbugs</groupId>
+            <artifactId>jsr305</artifactId>
+            <version>3.0.2</version>
+        </dependency>
         <dependency>
             <groupId>com.google.cloud</groupId>
             <artifactId>google-cloud-storage</artifactId>
