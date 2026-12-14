@@ -123,7 +123,7 @@
         <org.apache.httpcomponents.httpclient.version>4.5.14</org.apache.httpcomponents.httpclient.version>
         <org.apache.httpcomponents.httpcore.version>4.4.16</org.apache.httpcomponents.httpcore.version>
         <org.apache.httpcomponents.core5.version>5.4.4</org.apache.httpcomponents.core5.version>
-        <org.bouncycastle.version>1.79</org.bouncycastle.version>
+        <org.bouncycastle.version>1.85</org.bouncycastle.version>
         <testcontainers.version>1.20.3</testcontainers.version>
         <org.slf4j.version>2.0.16</org.slf4j.version>
         <com.jayway.jsonpath.version>2.9.0</com.jayway.jsonpath.version>
