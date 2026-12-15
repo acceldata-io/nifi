@@ -182,7 +182,7 @@
         <!-- Security -->
         <nimbus-jose-jwt.version>10.6</nimbus-jose-jwt.version>
         <nimbus-oauth2-oidc.version>11.30.1</nimbus-oauth2-oidc.version>
-        <org.bouncycastle.version>1.83</org.bouncycastle.version>
+        <org.bouncycastle.version>1.85</org.bouncycastle.version>
 
         <!-- Utilities -->
         <caffeine.version>3.2.3</caffeine.version>
