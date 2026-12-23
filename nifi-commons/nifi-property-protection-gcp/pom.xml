@@ -24,6 +24,7 @@
     <properties>
         <gcp.sdk.version>26.40.0</gcp.sdk.version>
         <guava.version>33.7.2-jre</guava.version>
+        <google-cloud-kms.version>2.55.0</google-cloud-kms.version>
         <odp.release.version>3.3.6.7-SNAPSHOT</odp.release.version>
 
     </properties>
@@ -62,6 +63,7 @@
         <dependency>
             <groupId>com.google.cloud</groupId>
             <artifactId>google-cloud-kms</artifactId>
+            <version>${google-cloud-kms.version}</version>
             <exclusions>
                 <exclusion>
                     <groupId>commons-logging</groupId>
